@@ -1,0 +1,24 @@
+package Desafio5;
+
+public abstract class ContaBancaria implements Conta{
+
+    double saldo;
+    TipoConta tipoConta;
+
+    public void consultaSaldo() {
+        System.out.println("Seu saldo é de R$:" + saldo);
+    }
+
+    public void depositar(double valor){
+        System.out.println("\nValor depositado!");
+    }
+
+    public ContaBancaria(double saldo) {
+        this.saldo = saldo;
+    }
+
+    public ContaBancaria(double saldo, TipoConta tipoConta) {
+        this(saldo);
+        this.tipoConta = tipoConta;
+    }
+}
